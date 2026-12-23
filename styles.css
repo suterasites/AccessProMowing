@@ -853,6 +853,32 @@ button { font: inherit; cursor: pointer; border: 0; background: none; color: inh
   color: #fff;
 }
 
+/* Scheduled maintenance: the capability layout on white, so it reads as its own band. */
+.maintenance { background: var(--white); }
+.maintenance .capability-card { background: var(--silver-soft); }
+.maintenance .capability-media img { position: absolute; inset: 0; opacity: 1; object-position: center 80%; }
+
+.maintenance-list {
+  list-style: none;
+  margin: 1.75rem 0 0;
+  padding: 0;
+}
+.maintenance-list li {
+  padding: 1rem 0;
+  border-top: 1px solid rgba(28, 28, 28, 0.12);
+  line-height: 1.55;
+  color: rgba(28, 28, 28, 0.72);
+}
+.maintenance-list strong { color: var(--charcoal); font-weight: 600; }
+.maintenance-area {
+  margin: 0;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(28, 28, 28, 0.12);
+  font-size: 0.95rem;
+  line-height: 1.55;
+  color: var(--charcoal);
+}
+
 @media (max-width: 900px) {
   .capability-grid { grid-template-columns: 1fr; gap: 1rem; }
   .capability-media { min-height: 380px; }
